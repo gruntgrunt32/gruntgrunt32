@@ -27,4 +27,3 @@ I also build data platforms (50+ production scrapers for one client), full-stack
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-%23121212.svg?style=for-the-badge&logo=github)](https://austin-reed.com)
 [![Upwork](https://img.shields.io/badge/Upwork-%2336C98C.svg?style=for-the-badge&logo=upwork)](https://www.upwork.com/freelancers/austinreed)
-[![Horizon Dev](https://img.shields.io/badge/Horizon_Dev-%235C4EE5.svg?style=for-the-badge&logo=google-chrome)](https://horizon.dev)
