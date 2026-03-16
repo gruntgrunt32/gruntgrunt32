@@ -1,34 +1,30 @@
-# 👋 Hey, I'm Austin Reed!
+# Hey, I'm Austin Reed.
 
-## 🚀 About Me
-- 💻 Full-stack developer and software architect with **10+ years of experience**.
-- 🛠️ Specializing in **Django**, **React**, **n8n**, and building **scalable, custom solutions**.
-- 🌟 Passionate about solving complex problems and delivering results-driven applications.
-- ⚡ Fun fact: I love coffee ☕, Muay Thai 🥊, and automating everything with Python.
+## 🔧 What I Do
 
----
+I rebuild legacy platforms and build production AI systems. My biggest project: a 32-year-old aviation data platform that was capping revenue. Rebuilt it from scratch, added OCR that extracts 1980s paper records, built AI pricing models, and automated 25 hours of weekly reporting down to one click. Revenue grew 67% in the first year.
 
-## 🛠️ Tech Stack
-### 🔧 Languages & Tools
-- **Languages**: Python, JavaScript, TypeScript, HTML, CSS
-- **Frameworks**: Django, React, Next.js, Node.js
-- **Tools**: Git, Docker, n8n, PostgreSQL, REST APIs, Web Scraping
-- **Front-End**: React, Next.js, Vue.js
-- **Back-End**: Django, Node.js, FastAPI
+I also build data platforms (50+ production scrapers for one client), full-stack SaaS products, and enterprise scraping systems.
 
-### 🚀 What I Do
-- Build **custom, scalable solutions** for businesses of all sizes.
-- Design and implement **secure, high-performance systems** with clean, maintainable code.
-- Create **responsive, user-friendly interfaces** with cutting-edge technologies.
+## ⚙️ Tech
 
----
+**Core:** Python, Django, React, FastAPI, PostgreSQL, AWS
 
-### 🌟 Fun Section
-- 🏆 **10+ years** building robust web apps.
-- 🌍 Impacted businesses across various industries.
-- 🤖 Automation enthusiast (Ask me about automating workflows with Python & n8n!).
+**AI/ML:** OpenAI, LangChain, Pinecone, OCR, RAG pipelines, voice agents
 
----
-## 🌐 Let's Connect!
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23121212.svg?style=for-the-badge&logo=github)](https://austin-reed.com)  
-[![Upwork](https://img.shields.io/badge/Upwork-%2336C98C.svg?style=for-the-badge&logo=upwork)](https://www.upwork.com/freelancers/~0112329b9885b8f1e1)
+**Data:** Puppeteer, web scraping at scale, ETL pipelines, Redis, Celery
+
+**DevOps:** Docker, GitHub Actions, Nginx, CI/CD
+
+## 📊 Track Record
+
+- ✅ 63 completed jobs on Upwork, 100% success rate
+- ✅ Expert Vetted (Top 1%)
+- ✅ 1,008 hours logged
+- ✅ Built for companies in aviation, insurance, legal, SaaS, and recruitment
+
+## 🔗 Links
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23121212.svg?style=for-the-badge&logo=github)](https://austin-reed.com)
+[![Upwork](https://img.shields.io/badge/Upwork-%2336C98C.svg?style=for-the-badge&logo=upwork)](https://www.upwork.com/freelancers/austinreed)
+[![Horizon Dev](https://img.shields.io/badge/Horizon_Dev-%235C4EE5.svg?style=for-the-badge&logo=google-chrome)](https://horizon.dev)
