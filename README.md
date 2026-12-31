@@ -1,29 +1,25 @@
-# Hey, I'm Austin Reed.
+# Austin Reed
 
-## 🔧 What I Do
+Senior AI engineer. I build AI systems that run in production, and the evaluation that shows whether they work.
 
-I rebuild legacy platforms and build production AI systems. My biggest project: a 32-year-old aviation data platform that was capping revenue. Rebuilt it from scratch, added OCR that extracts 1980s paper records, built AI pricing models, and automated 25 hours of weekly reporting down to one click. Revenue grew 67% in the first year.
+## Recent work
 
-I also build data platforms (50+ production scrapers for one client), full-stack SaaS products, and enterprise scraping systems.
+- **Evaluation suite for a production AI analyst.** 30 question templates across 14 customer accounts, 282 runs, 5,792 graded answers. Each answer is graded on accuracy, repeat consistency, response time and cost, and each failure is traced with LangSmith to the step that caused it.
+- **VREF Aviation.** Rebuilt a 30-year-old aircraft valuation platform in Django and React, migrated 11 million records with zero downtime, and built the OCR and AI pipeline that turned decades of scanned FAA records into a searchable database. Revenue grew 67% in the year after the rebuild.
+- **Reply classification.** A Claude classifier that reads every reply across 100+ sales inboxes, sorts each into one of six categories with a written reason, and routes interested replies to a person within ten minutes.
 
-## ⚙️ Tech
+## Stack
 
-**Core:** Python, Django, React, FastAPI, PostgreSQL, AWS
+**AI:** Claude and OpenAI models, LLM agents and tool use, evaluation suites, RAG, classification, OCR pipelines, LangGraph, LangChain, LangSmith, MCP
 
-**AI/ML:** OpenAI, LangChain, Pinecone, OCR, RAG pipelines, voice agents
+**Backend and data:** Python, Django, FastAPI, Node.js, PostgreSQL, BigQuery, Supabase, Pinecone, Scrapy
 
-**Data:** Puppeteer, web scraping at scale, ETL pipelines, Redis, Celery
+**Front end:** React, Next.js
 
-**DevOps:** Docker, GitHub Actions, Nginx, CI/CD
+**Infrastructure:** AWS, Docker, Kubernetes, GitHub Actions, n8n
 
-## 📊 Track Record
+Most of my work lives in private client repositories.
 
-- ✅ 63 completed jobs on Upwork, 100% success rate
-- ✅ Expert Vetted (Top 1%)
-- ✅ 1,008 hours logged
-- ✅ Built for companies in aviation, insurance, legal, SaaS, and recruitment
+## Contact
 
-## 🔗 Links
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23121212.svg?style=for-the-badge&logo=github)](https://austin-reed.com)
-[![Upwork](https://img.shields.io/badge/Upwork-%2336C98C.svg?style=for-the-badge&logo=upwork)](https://www.upwork.com/freelancers/austinreed)
+[austin-reed.com](https://austin-reed.com) · [LinkedIn](https://www.linkedin.com/in/automationsexpert/) · austin@austin-reed.com
