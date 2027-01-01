@@ -1,25 +1,34 @@
-# Austin Reed
+# Hey, I'm Austin Reed.
 
-Senior AI engineer. I build AI systems that run in production, and the evaluation that shows whether they work.
+## 🔧 What I Do
 
-## Recent work
+I build AI products end to end: the agents, the back end, the front end and the infrastructure. Most recently I rebuilt a company's customer-facing AI analyst, along with its test suite and deployment. It's live with customers, answers in 4 to 6 seconds instead of 30, and 5,792 of its answers have been checked against the correct number.
 
-- **Evaluation suite for a production AI analyst.** 30 question templates across 14 customer accounts, 282 runs, 5,792 graded answers. Each answer is graded on accuracy, repeat consistency, response time and cost, and each failure is traced with LangSmith to the step that caused it.
-- **VREF Aviation.** Rebuilt a 30-year-old aircraft valuation platform in Django and React, migrated 11 million records with zero downtime, and built the OCR and AI pipeline that turned decades of scanned FAA records into a searchable database. Revenue grew 67% in the year after the rebuild.
-- **Reply classification.** A Claude classifier that reads every reply across 100+ sales inboxes, sorts each into one of six categories with a written reason, and routes interested replies to a person within ten minutes.
+I also rebuild legacy platforms. For VREF Aviation I rebuilt the 30-year-old platform the aviation industry prices aircraft on, added OCR and AI that read decades of scanned FAA records, and migrated 11 million records with zero downtime. Revenue grew 67% the next year.
 
-## Stack
+And I build data systems. For one client I turned 72 million flight records into a map of where to sell aircraft parts, and ran 50+ production scrapers tracking part prices.
 
-**AI:** Claude and OpenAI models, LLM agents and tool use, evaluation suites, RAG, classification, OCR pipelines, LangGraph, LangChain, LangSmith, MCP
+## ⚙️ Tech
 
-**Backend and data:** Python, Django, FastAPI, Node.js, PostgreSQL, BigQuery, Supabase, Pinecone, Scrapy
+**AI:** Claude, OpenAI, Llama 3, Mixtral, LangGraph, LangChain, LangSmith, MCP, RAG, Pinecone, OCR pipelines, evals
 
-**Front end:** React, Next.js
+**Core:** Python, Django, FastAPI, Flask, Node.js, Express, JavaScript, TypeScript, React, Next.js, Vue
 
-**Infrastructure:** AWS, Docker, Kubernetes, GitHub Actions, n8n
+**Data:** PostgreSQL, BigQuery, Supabase, Scrapy, Selenium, Puppeteer, Prophet, web scraping at scale
 
-Most of my work lives in private client repositories.
+**DevOps:** AWS, Docker, Docker Swarm, Kubernetes, Prefect, Sentry, GitHub Actions, CI/CD
 
-## Contact
+## 📊 Track Record
 
-[austin-reed.com](https://austin-reed.com) · [LinkedIn](https://www.linkedin.com/in/automationsexpert/) · austin@austin-reed.com
+- ✅ 100+ projects shipped to production
+- ✅ 63 completed jobs on Upwork, 100% Job Success
+- ✅ Expert-Vetted (top 1%), 1,008 hours logged
+- ✅ Clients include VREF Aviation, Microsoft, DataStax and Coldspark Digital
+- ✅ Built for companies in aviation, automotive, insurance, legal, SaaS and recruitment
+- ✅ Most of my code lives in private client repositories
+
+## 🔗 Links
+
+[![Website](https://img.shields.io/badge/Website-%23121212.svg?style=for-the-badge&logo=github)](https://austin-reed.com)
+[![Upwork](https://img.shields.io/badge/Upwork-%2336C98C.svg?style=for-the-badge&logo=upwork)](https://www.upwork.com/freelancers/legacyrebuildexpert)
+[![Email](https://img.shields.io/badge/Email-%230A66C2.svg?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:austin@austin-reed.com)
